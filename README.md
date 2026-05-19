@@ -22,7 +22,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
 
 #### 🤖 AI-Assisted Development
-![AI-Powered](https://img.shields.io/badge/AI--Assisted-Prompt%20Engineering-blueviolet?style=for-the-badge)
+![AI-Powered](https://img.shields.io/badge/AI--Assisted-blueviolet?style=for-the-badge)
 
 ---
 
